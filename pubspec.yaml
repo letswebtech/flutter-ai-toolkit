@@ -1,0 +1,30 @@
+name: flutter_ai_toolkit
+description: A comprehensive toolkit for building AI-powered Flutter applications with multi-provider support, streaming responses, memory management, and extensible tool system.
+version: 0.1.0
+homepage: https://github.com/letswebtech/flutter-ai-toolkit
+repository: https://github.com/letswebtech/flutter-ai-toolkit
+issue_tracker: https://github.com/letswebtech/flutter-ai-toolkit/issues
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  rxdart: ^0.27.7
+  shared_preferences: ^2.2.2
+  uuid: ^4.2.1
+  json_annotation: ^4.8.1
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.1
+  mockito: ^5.4.4
+
+flutter:

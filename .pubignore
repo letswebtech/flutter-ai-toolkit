@@ -1,0 +1,25 @@
+# IDE files
+.idea/
+*.iml
+.vscode/
+.fleet/
+.claude/
+
+# Build artifacts
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Documentation (keep only README, CHANGELOG, LICENSE)
+PUBLISHING.md
+PACKAGE_SUMMARY.md
+
+# Other
+.DS_Store
+*.swp
+*.swo
+*~
