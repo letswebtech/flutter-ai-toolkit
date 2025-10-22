@@ -1,4 +1,4 @@
-name: flutter_ai_toolkit
+name: flutter_ai_agent_tool
 description: A comprehensive toolkit for building AI-powered Flutter applications with multi-provider support, streaming responses, memory management, and extensible tool system.
 version: 0.1.0
 homepage: https://github.com/letswebtech/flutter-ai-toolkit

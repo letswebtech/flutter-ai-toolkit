@@ -1,5 +1,5 @@
-name: flutter_ai_toolkit_example
-description: Example app for flutter_ai_toolkit package
+name: flutter_ai_agent_tool_example
+description: Example app for flutter_ai_agent_tool package
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_ai_toolkit:
+  flutter_ai_agent_tool:
     path: ../
 
 dev_dependencies:

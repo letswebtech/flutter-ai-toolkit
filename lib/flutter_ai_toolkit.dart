@@ -1,4 +1,4 @@
-// Flutter AI Toolkit - Main library export
+// Flutter AI Agent Tool - Main library export
 
 // Core exports
 export 'src/core/message.dart';

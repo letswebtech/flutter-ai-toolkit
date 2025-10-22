@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutter_ai_toolkit/flutter_ai_toolkit.dart';
+import 'package:flutter_ai_agent_tool/flutter_ai_toolkit.dart';
 
 void main() {
   group('CalculatorTool', () {
