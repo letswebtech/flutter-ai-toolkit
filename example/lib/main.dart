@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_ai_agent_tool/flutter_ai_toolkit.dart';
+import 'package:flutter_ai_agent_tool/flutter_ai_agent_tool.dart';
 
 void main() {
   runApp(const MyApp());

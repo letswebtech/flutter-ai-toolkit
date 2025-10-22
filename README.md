@@ -43,7 +43,7 @@ You'll need API keys from one or more of these providers:
 ### Basic Chat Example
 
 ```dart
-import 'package:flutter_ai_agent_tool/flutter_ai_toolkit.dart';
+import 'package:flutter_ai_agent_tool/flutter_ai_agent_tool.dart';
 
 // Create a provider
 final provider = OpenAIProvider(
@@ -76,7 +76,7 @@ agent.chatStream('Tell me a story').listen((chunk) {
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:flutter_ai_agent_tool/flutter_ai_toolkit.dart';
+import 'package:flutter_ai_agent_tool/flutter_ai_agent_tool.dart';
 
 class ChatScreen extends StatefulWidget {
   @override
@@ -118,7 +118,7 @@ class _ChatScreenState extends State<ChatScreen> {
 ### Adding Tools to Your Agent
 
 ```dart
-import 'package:flutter_ai_agent_tool/flutter_ai_toolkit.dart';
+import 'package:flutter_ai_agent_tool/flutter_ai_agent_tool.dart';
 
 // Create agent with tools
 final agent = AIAgent(
